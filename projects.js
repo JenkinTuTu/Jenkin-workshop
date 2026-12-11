@@ -115,6 +115,7 @@ window.JENKIN_PROJECTS = {
   "ad1": {
     "meta": { "role": "Film Editor", "client": "Perfect Diary", "category": "Commercial" },
     "video": "https://geo.dailymotion.com/player.html?video=x9xbwqo&autoplay=0&mute=1&controls=1",
+    "domestic": "https://media.jenkinworkshop.com/PERFECT%20DIARY%20%C3%97%20%E9%81%93%E6%9E%9D%E9%A7%BF%E4%BD%91%E3%80%8C%E3%83%A1%E3%82%A4%E3%82%AF%E3%81%A8%E3%82%B9%E3%82%AD%E3%83%B3%E3%82%B1%E3%82%A2%E3%81%8B%E3%82%99%E4%B8%80%E4%BD%93%E3%81%A8%E3%81%AA%E3%82%8B%E3%80%8D%E6%96%B0CM%2015%E7%A7%92ver..mp4",
     "external": null,
     "stills": [
       "assets/ad1-still-1.jpg",

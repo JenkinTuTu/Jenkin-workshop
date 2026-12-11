@@ -252,6 +252,7 @@ window.JENKIN_PROJECTS = {
     ]
   },
   "ad8": {
+    "domestic": "https://media.jenkinworkshop.com/%E8%8C%B6%E7%81%B5CHALING%20%E5%93%81%E7%89%8CTVC.mp4",
     "video": "https://geo.dailymotion.com/player.html?video=x9rtyry&autoplay=0&mute=1&controls=1",
     "external": null,
     "stills": [
@@ -324,6 +325,7 @@ window.JENKIN_PROJECTS = {
     ]
   },
   "ad12": {
+    "domestic": "https://media.jenkinworkshop.com/%E3%80%8C%E5%8B%87%E6%95%A2%E4%B8%94%E6%B8%A9%E6%9F%94%E3%80%8D%E9%80%90%E6%9C%ACx%E9%99%88%E9%83%BD%E7%81%B5.mp4",
     "video": "https://geo.dailymotion.com/player.html?video=x9rvh0y&autoplay=0&mute=1&controls=1",
     "external": null,
     "stills": [
@@ -439,6 +441,7 @@ window.JENKIN_PROJECTS = {
     ]
   },
   "ad19": {
+    "domestic": "https://media.jenkinworkshop.com/ARMANI_EDITORIAL%20VIDEO%EF%BD%9C%E5%BC%A0%E5%B0%8F%E6%96%90.mp4",
     "video": "https://geo.dailymotion.com/player.html?video=x9xf1ae&autoplay=0&mute=1&controls=1",
     "external": null,
     "stills": [
@@ -457,6 +460,7 @@ window.JENKIN_PROJECTS = {
     ]
   },
   "ad20": {
+    "domestic": "https://media.jenkinworkshop.com/ARMANI_EDITORIAL%20VIDEO%EF%BD%9C%E6%96%87%E6%B7%87.mp4",
     "video": "https://geo.dailymotion.com/player.html?video=x9xf1gk&autoplay=0&mute=1&controls=1",
     "external": null,
     "stills": [
@@ -475,6 +479,7 @@ window.JENKIN_PROJECTS = {
     ]
   },
   "ad21": {
+    "domestic": "https://media.jenkinworkshop.com/%E9%80%90%E6%9C%AC%EF%BD%9C%E4%BE%AF%E6%98%8E%E6%98%8A%20%E5%93%81%E7%89%8C%E5%A4%A7%E4%BD%BF%20%E5%AE%98%E5%AE%A3%E7%89%88.mp4",
     "video": "https://geo.dailymotion.com/player.html?video=x9slboc&autoplay=0&mute=1&controls=1",
     "external": null,
     "stills": [

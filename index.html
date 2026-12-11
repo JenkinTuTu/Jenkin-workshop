@@ -44,7 +44,7 @@
   <link rel="preconnect" href="https://vimeo.com">
 
   <!-- Styles -->
-  <link rel="stylesheet" href="style.css?v=20260730-4">
+  <link rel="stylesheet" href="style.css?v=20261211-playback">
 
   <!-- JSON-LD Structured Data -->
   <script type="application/ld+json">
@@ -571,6 +571,7 @@
   <script defer src="i18n.js"></script>
   <script defer src="site.js"></script>
   <script defer src="projects.js?v=20260730-2"></script>
+  <script defer src="video-sources.js?v=20261211"></script>
   <script defer>
     (() => {
       function renderWorkTitles() {
@@ -601,29 +602,6 @@
         modal.close();
         modalContent.replaceChildren();
         opener?.focus();
-      };
-
-      const createVideo = (source) => {
-        if (!source) return null;
-        const section = document.createElement('section');
-        section.className = 'project-video';
-        const wrapper = document.createElement('div');
-        wrapper.className = 'video-wrapper';
-        const frame = document.createElement('iframe');
-        const url = new URL(source);
-        url.searchParams.set('autoplay', '1');
-        frame.title = modalTitle.textContent;
-        frame.loading = 'eager';
-        frame.allow = 'autoplay; fullscreen; picture-in-picture; web-share';
-        frame.allowFullscreen = true;
-        if (url.hostname.includes('dailymotion.com')) {
-          frame.referrerPolicy = 'strict-origin-when-cross-origin';
-          frame.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
-        }
-        frame.src = url.href;
-        wrapper.append(frame);
-        section.append(wrapper);
-        return section;
       };
 
       const createStills = (stills) => {
@@ -712,15 +690,22 @@
           });
           if (metadata.childElementCount) fragment.append(metadata);
         }
-        const videos = project.videos || (project.video ? [{ source: project.video }] : []);
-        videos.forEach((clip) => {
+        const videos = project.videos || (project.video || project.domestic ? [{
+          source: project.video, domestic: project.domestic, external: project.external
+        }] : []);
+        videos.forEach((clip, index) => {
           if (clip.label) {
             const label = document.createElement('h3');
             label.className = 'work-modal__section-title work-modal__clip-title';
             label.textContent = clip.label;
             fragment.append(label);
           }
-          const video = createVideo(clip.source);
+          const video = window.JenkinVideoSources?.create(clip, {
+            title: clip.label ? modalTitle.textContent + ' — ' + clip.label : modalTitle.textContent,
+            language,
+            key: link.dataset.project + ':' + index,
+            external: clip.external
+          });
           if (video) fragment.append(video);
         });
         const stills = createStills(project.stills);
@@ -735,7 +720,7 @@
           cover.append(link.querySelector('img').cloneNode(true));
           fragment.append(cover);
         }
-        if (project.external) {
+        if (project.external && (project.videos || !videos.length)) {
           const external = document.createElement('a');
           external.className = 'work-modal__standalone';
           external.href = project.external;

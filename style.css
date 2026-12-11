@@ -1830,3 +1830,47 @@ body > footer a {
 .work-modal__description p {
   margin: 0 0 14px;
 }
+
+/* Playback source choices inside the existing project dialog. */
+.work-video-controls {
+  color: var(--text-muted);
+  margin: .75rem 0 0;
+  font-size: .8rem;
+  line-height: 1.5;
+}
+.work-video-controls__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .375rem .5rem;
+}
+.work-video-controls__label { font-weight: 600; }
+.work-video-controls__active { color: var(--text); margin-inline-end: .5rem; }
+.work-video-controls a,
+.work-video-controls button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: .35rem .7rem;
+  border: 1px solid rgba(255,255,255,.2);
+  background: transparent;
+  border-radius: .3rem;
+  color: inherit;
+  font: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+.work-video-controls button[aria-pressed="true"],
+.work-video-controls button:hover,
+.work-video-controls a:hover {
+  background: rgba(255,255,255,.1);
+  color: #fff;
+  border-color: rgba(255,255,255,.45);
+}
+.work-video-controls button:focus-visible,
+.work-video-controls a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+.work-video-controls [hidden] { display: none; }
+.work-video-controls__message { margin: .45rem 0 0; }

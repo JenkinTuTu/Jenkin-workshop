@@ -315,6 +315,7 @@ window.JENKIN_PROJECTS = {
     ]
   },
   "ad11": {
+    "domestic": "https://media.jenkinworkshop.com/%E5%A4%A9%E7%8C%AB0%E5%88%86%E8%B4%9D%E5%91%90%E5%96%8A%20.mp4",
     "video": "https://geo.dailymotion.com/player.html?video=x9rvfts&autoplay=0&mute=1&controls=1",
     "external": null,
     "stills": [

@@ -1,5 +1,6 @@
 window.JENKIN_PROJECTS = {
   "ai1": {
+    "domestic": "https://media.jenkinworkshop.com/BMW%20i7%20First%20%E6%A6%82%E5%BF%B5%E7%89%87.mp4",
     "meta": { "role": "Film Editor & AI Visual Creator", "client": "BMW", "category": "AI Film" },
     "video": "https://geo.dailymotion.com/player.html?video=xat4pby&autoplay=0&mute=1&controls=1",
     "external": "https://www.dailymotion.com/video/xat4pby",
@@ -84,6 +85,7 @@ window.JENKIN_PROJECTS = {
     ]
   },
   "brand1": {
+    "domestic": "https://media.jenkinworkshop.com/%E3%80%8A%E4%B9%98%E9%A3%8E%E4%B8%8A%E6%9D%BF%20%E4%B8%80%E8%B5%B7%E4%B8%8A%E5%9C%BA%E3%80%8B%20%E4%B8%AD%E5%9B%BD%E4%BA%BA%E4%BF%9D%E2%9C%96%EF%B8%8F%E5%9B%BD%E5%AE%B6%E6%BB%91%E6%9D%BF%E9%98%9F.mp4",
     "meta": { "role": "Film Editor", "client": "China National Skateboarding Team", "category": "Brand Film" },
     "video": "https://geo.dailymotion.com/player.html?video=k3pTQ0Lf2l7GcqIg2ya&autoplay=0&mute=1&controls=1",
     "external": "https://dai.ly/k3pTQ0Lf2l7GcqIg2ya",
@@ -131,6 +133,7 @@ window.JENKIN_PROJECTS = {
     ]
   },
   "ad2": {
+    "domestic": "https://media.jenkinworkshop.com/%E6%97%A5%E5%8F%91%E7%BA%BA%E6%9C%BA%E5%93%81%E7%89%8C%E5%BD%A2%E8%B1%A1%E7%89%87.mp4",
     "video": "https://player.vimeo.com/video/1124756860?title=0&byline=0&portrait=0",
     "external": null,
     "stills": [
@@ -157,6 +160,7 @@ window.JENKIN_PROJECTS = {
     ]
   },
   "ad3": {
+    "domestic": "https://media.jenkinworkshop.com/%E8%95%BE%E8%99%8E%E6%98%86%E4%BB%91.mp4",
     "video": "https://player.vimeo.com/video/1124443345?title=0&byline=0&portrait=0",
     "external": null,
     "stills": [
@@ -179,6 +183,7 @@ window.JENKIN_PROJECTS = {
     ]
   },
   "ad4": {
+    "domestic": "https://media.jenkinworkshop.com/ASICS%20%E4%BA%9A%E7%91%9F%E5%A3%AB%20%23%E6%88%91%E8%87%AA%E5%B8%A6%E6%84%9F%20%EF%BD%9C%E5%BD%AD%E6%98%B1%E7%95%85%20%E5%88%98%E5%BE%AA%E5%AD%90%E5%A2%A8%20%E6%9B%B2%E6%98%A5%E9%9B%A8.mp4",
     "meta": { "role": "Film Editor", "client": "ASICS", "category": "Commercial" },
     "video": "https://geo.dailymotion.com/player.html?video=xa5poja&autoplay=0&mute=1&controls=1",
     "external": null,
@@ -216,6 +221,7 @@ window.JENKIN_PROJECTS = {
     ]
   },
   "ad6": {
+    "domestic": "https://media.jenkinworkshop.com/LESS%2024SS%20%E8%BF%85%E7%9A%84%E7%95%B0%E8%B1%A1%E6%97%85%E8%A1%8C.mp4",
     "video": "https://geo.dailymotion.com/player.html?video=x9rtrzg&autoplay=0&mute=1&controls=1",
     "external": null,
     "stills": [
@@ -271,6 +277,7 @@ window.JENKIN_PROJECTS = {
     ]
   },
   "ad9": {
+    "domestic": "https://media.jenkinworkshop.com/%E6%8A%A5%E5%96%9C%E9%B8%9F%2024SS%E8%BF%90%E5%8A%A8%E8%A5%BF%E6%9C%8D%E7%B3%BB%E5%88%97%20-%20%E8%84%91%E5%86%85%E5%89%A7%E5%9C%BA.mp4",
     "video": "https://geo.dailymotion.com/player.html?video=x9rtz3i&autoplay=0&mute=1&controls=1",
     "external": null,
     "stills": [
@@ -289,6 +296,7 @@ window.JENKIN_PROJECTS = {
     ]
   },
   "ad10": {
+    "domestic": "https://media.jenkinworkshop.com/Toefl%E6%89%98%E7%A6%8F%20TVC%202024.mp4",
     "video": "https://geo.dailymotion.com/player.html?video=x9ru0v8&autoplay=0&mute=1&controls=1",
     "external": null,
     "stills": [
@@ -362,6 +370,7 @@ window.JENKIN_PROJECTS = {
     ]
   },
   "ad14": {
+    "domestic": "https://media.jenkinworkshop.com/%E9%87%91%E5%8D%A1%E6%88%B4%E7%8F%8A%E2%9C%96%EF%B8%8FVogue.mp4",
     "meta": { "role": "Film Editor", "client": "VOGUE", "category": "Editorial Film" },
     "video": "https://geo.dailymotion.com/player.html?video=x9s9m3e&autoplay=0&mute=1&controls=1",
     "external": null,
@@ -377,6 +386,7 @@ window.JENKIN_PROJECTS = {
     ]
   },
   "ad15": {
+    "domestic": "https://media.jenkinworkshop.com/%E5%87%AF%E8%BF%AA%E6%8B%89%E5%85%8B%E6%96%B0XT6_%E5%AE%A3%E4%BC%A0%E7%89%87.mp4",
     "video": "https://geo.dailymotion.com/player.html?video=x9s9m1e&autoplay=0&mute=1&controls=1",
     "external": null,
     "stills": [
@@ -409,6 +419,7 @@ window.JENKIN_PROJECTS = {
     ]
   },
   "ad17": {
+    "domestic": "https://media.jenkinworkshop.com/%E7%BE%8E%E5%9B%A2%E9%B2%9C%E8%8A%B12024_3_20251017180321.mp4",
     "video": "https://geo.dailymotion.com/player.html?video=x9sb07s&autoplay=0&mute=1&controls=1",
     "external": null,
     "stills": [
@@ -498,6 +509,7 @@ window.JENKIN_PROJECTS = {
     ]
   },
   "ad22": {
+    "domestic": "https://media.jenkinworkshop.com/%E9%98%BF%E7%BB%B4%E5%A1%94012%E2%9C%96%EF%B8%8F%E6%9D%8E%E5%A8%9C.mp4",
     "video": "https://geo.dailymotion.com/player.html?video=x9rvgu0&autoplay=0&mute=1&controls=1",
     "external": null,
     "stills": [
@@ -516,6 +528,7 @@ window.JENKIN_PROJECTS = {
     ]
   },
   "doc1": {
+    "domestic": "https://media.jenkinworkshop.com/LOEWE%E7%BD%97%E6%84%8F%E5%A8%812023%E6%97%A9%E6%98%A5-%E7%BA%AF%E8%89%B2%E5%A4%A9%E6%88%90.mp4",
     "meta": { "role": "Film Editor", "client": "LOEWE", "category": "Brand Film" },
     "video": "https://geo.dailymotion.com/player.html?video=x9ru064&autoplay=0&mute=1&controls=1",
     "external": null,
@@ -535,6 +548,7 @@ window.JENKIN_PROJECTS = {
     ]
   },
   "doc2": {
+    "domestic": "https://media.jenkinworkshop.com/%E2%80%9C%E5%A5%B9%E7%9A%84%E8%A1%A3%E6%A9%B1%E2%80%9D%20%E5%AE%98%E5%AE%A3%E4%B8%BB%E9%A2%98%E7%89%87%20feat.%E6%9D%A8%E5%AD%90%E5%A7%97.mp4",
     "video": "https://geo.dailymotion.com/player.html?video=x9ru04y&autoplay=0&mute=1&controls=1",
     "external": null,
     "stills": [
